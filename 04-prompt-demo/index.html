@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <title>Tacos Exercise</title>
+  </head>
+  <body>
+    
+    <script type="text/javascript">
+      //1. ask the user if they like tacos Store the response in a variable called confirmTacos
+      let confirmTacos = confirm("Do you like tacos?");
+      
+
+      //1. ask the user if they like horchata. Store the response in a variable called confirmHorchata
+      // let confirmHorchata = confirm("Do you like horchata?");
+
+      //3. Ask the user what kind of tacos they like. Store the response in a variable called tacoType
+      // let tacoType = prompt("What kind of tacos do you like?");
+
+      // console.log(confirmTacos, confirmHorchata, tacoType);
+
+      // If the user likes tacos render an alert that states the types of tacos that they like.
+      if ( confirmTacos === false ) {
+        let confirmHorchata = confirm("Do you like horchata?");
+      } else {
+        let tacoType = prompt("What kind of tacos do you like?");
+
+      }
+
+      // If the user likes horchata run an alert stating that they like horchata
+      if (confirmHorchata === true) {
+        alert("You like horchata");
+      }
+
+      // If neither of the previous condition were true, do something else 
+      if (confirmTacos === false && confirmHorchata === false) {
+        alert("You don't like tacos with horchata");
+      }
+      
+
+    </script>
+    
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="UTF-8">
+    <title>Lemonade Stand Console - Unsolved</title>
+  </head>
+  <body>
+    
+    <script type="text/javascript">
+
+        let userLastName = prompt("What is your last name?");
+
+        console.log( userLastName);
+
+        let userFirstName = prompt("Mr./Mrs./Other " + userLastName + " what is your first name");
+
+        console.log(userFirstName);
+
+        let willLogIn = confirm("Would you like to log in?");
+
+        console.log(willLogIn);
+
+        if (willLogIn) {
+            alert(`Hello ${userFirstName} you are logged in` )
+        }
+        else {
+            alert(`Goodbye ${userFirstName} you will not be logged`)
+        }
+
+    </script>
+    
+  </body>
+</html>
